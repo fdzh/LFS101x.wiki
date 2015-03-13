@@ -1,6 +1,6 @@
 Welcome to the LFS101x-Introduction-to-Linux-in-Chinese wiki!
 
-#LFS101X PULL教程 
+#LFS101X PR
 
 1, 打开https://github.com/fdzh/LFS101x                  #先fork一份到你自己的仓库
   
