@@ -1,4 +1,6 @@
 Welcome to the LFS101x-Introduction-to-Linux-in-Chinese wiki!
+-
+[翻译文件/进度](https://github.com/fdzh/LFS101x/wiki/%E7%BF%BB%E8%AF%91%E6%96%87%E4%BB%B6)
 
 #LFS101X PR Guide
 
