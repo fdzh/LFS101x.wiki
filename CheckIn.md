@@ -1,2 +1,1 @@
-请按照此格式报名：
-姓名:xxx 邮箱：xxx#xxx.com
+姓名:Premium Peng 邮箱：pagict@gmail.com
