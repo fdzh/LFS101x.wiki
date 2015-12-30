@@ -1,1 +1,2 @@
-姓名:Premium Peng 邮箱：pagict@gmail.com
+请按以下格式填写
+姓名:XXX 邮箱：xxx#xxx.com
